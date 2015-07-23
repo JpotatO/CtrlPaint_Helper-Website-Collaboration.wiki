@@ -1,5 +1,5 @@
 >### HowTo:
->[[Audio Transcription & Subtitles|HowTo:-Transcription-and-Subtitles]]  
+>[[Transcript' & Subtitles|HowTo:-Transcription-and-Subtitles]]  
 >[[Working with Github|HowTo:-Github]]
 
 ***
