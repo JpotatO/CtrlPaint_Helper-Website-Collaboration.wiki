@@ -1,1 +1,2 @@
-[[HowTo:Transcription|HowTo:-Audio-Transcription-and-Subtitles]]
+[[HowTo: Transcript, Subtitles|HowTo:-Audio-Transcription-and-Subtitles]]
+[[HowTo: Github|HowTo:-Github]]
